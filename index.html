@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obstacle Rush Racing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-layout" aria-label="Game and instructions layout">
+      <aside class="side-panel left-panel" aria-label="Game title and controls">
+        <header class="title-wrap">
+          <h1>Obstacle Rush Racing Game</h1>
+          <p>Canvas-powered top-down racing challenge</p>
+        </header>
+        <div class="info-stack">
+          <div class="pill"><strong>Move:</strong> Arrow Keys or W A S D</div>
+          <div class="pill"><strong>Pause / Continue:</strong> Space Bar</div>
+        </div>
+      </aside>
+
+      <section class="canvas-wrap">
+        <canvas id="gameCanvas" aria-label="Obstacle Rush Racing Game canvas"></canvas>
+
+        <div id="overlay" class="overlay" aria-live="polite">
+          <h2 id="overlayTitle">Obstacle Rush Racing Game</h2>
+          <p id="overlayText">Press Space to Start</p>
+          <button id="restartButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <aside class="side-panel right-panel" aria-label="Game options and instructions">
+        <section class="hud-panel" aria-label="Game controls">
+          <div class="pill"><strong>Restart:</strong> Enter or Restart Button</div>
+          <div class="pill"><strong>Goal:</strong> Dodge traffic and survive longer</div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
